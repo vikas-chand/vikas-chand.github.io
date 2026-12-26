@@ -58,10 +58,10 @@
       <section class="about chapter" id="about" aria-labelledby="about-title">
         <div>
           <h2 class="eyebrow" id="about-title">About</h2>
-          <p class="personal-lead">During my PhD in Mumbai, I worked on a burst that AstroSat caught <em>through the side of the telescope.</em></p>
+          <p class="personal-lead">I investigate relativistic outflows through prompt gamma-ray burst emission and afterglows, and search for GeV counterparts of candidate magnetar giant flares.</p><p>My work uses spectra, polarization and afterglow searches, with data from missions including Fermi, Swift and AstroSat. During my PhD in Mumbai, I worked on a burst that AstroSat caught <em>through the side of the telescope.</em></p>
           <p>It was the CZT Imager’s first day. Swift spotted an explosion 61° from where AstroSat was pointing. Some of its gamma rays had enough energy to pass through the imager’s side shielding. The pattern they left across the detectors helped us trace the burst back to its patch of sky.</p>
           <p>We came back to that burst later. On a plot of brightness against time, it looked like a single flash. When we sorted the photons by energy, we found a hint of a second pulse hiding in the first.</p>
-          <div class="text-links"><a href="https://doi.org/10.3847/1538-4357/833/1/86">Our first AstroSat paper</a><a href="https://www.isro.gov.in/mission_PSLV_C30_AstroSat_CZT_Gamarays.html">ISRO’s first-day account</a></div>
+          <div class="text-links"><a href="https://doi.org/10.3847/1538-4357/833/1/86">Our first AstroSat paper</a> <a href="https://arxiv.org/abs/1707.09924">Follow-up spectral analysis</a><a href="https://www.isro.gov.in/mission_PSLV_C30_AstroSat_CZT_Gamarays.html">ISRO’s first-day account</a></div>
         </div>
       </section>
       <section class="chapter" id="research" aria-labelledby="research-title">
@@ -71,9 +71,9 @@
           <div class="feature-text">
             <p class="kicker">Fermi Large Area Telescope</p>
             <h3>Three photons from <em>Sculptor.</em></h3>
-            <p>A magnetar is the dense remnant of a star with an extraordinarily strong magnetic field. In April 2020, one in the Sculptor galaxy flared for a fraction of a second. Fermi caught three high-energy photons from its direction much later. The first arrived 19 seconds after the flash, the last nearly five minutes after it.</p>
-            <p>Did other magnetars leave a glow like this? My collaborators and I went back through Fermi’s records for six more suspected giant flares. Sculptor is still the only one of the seven where we can see that glow.</p>
-            <div class="text-links"><a href="https://doi.org/10.3847/1538-4357/ae969d">Read the paper</a><a href="https://github.com/vikas-chand/MGF-LAT-Analysis">Analysis code</a></div>
+            <p>A magnetar is the dense remnant of a star with an extraordinarily strong magnetic field. In April 2020, Fermi detected a brief flare from the direction of the Sculptor galaxy, consistent with a magnetar giant flare. Its LAT instrument detected three high-energy photons from that direction between 19 and 284 seconds after the initial flash.</p>
+            <p>My collaborators and I searched Fermi-LAT data for GeV emission from seven candidate magnetar giant flares using likelihood, stacking and photon-triplet analyses. We recovered GRB 200415A's delayed signal, but detected no GeV counterpart in the other six. For three candidates, the first 100 seconds had no exposure under standard selections, leaving any very early glow unconstrained.</p>
+            <div class="text-links"><a href="https://doi.org/10.1038/s41550-020-01287-8">Original LAT detection</a><a href="https://doi.org/10.3847/1538-4357/ae969d">Our search</a><a href="https://github.com/vikas-chand/MGF-LAT-Analysis">Analysis code</a></div>
           </div>
           <figure class="flux-figure">
           <a class="enlarge-plot" href="magnetar-flare-flux.svg">
@@ -85,17 +85,17 @@
         </div>
         <div class="notes"><article id="rs-tev">
           <h3>How fast was the jet?</h3>
-          <p>Gamma rays can collide inside a burst and turn into an electron and its antimatter partner. How many rays escape depends on how fast the jet is moving. In GRB 190114C we could see where the supply of high-energy photons fell off.</p>
+          <p>For GRB 190114C, my collaborators and I combined Fermi's GBM and low-energy LAT data. Between 3 and 4 seconds after the trigger, a fitted additional component had a cutoff around 50 MeV. If photon–photon pair production caused the cutoff, it constrains the jet's Lorentz factor and the emission site.</p>
           <a href="https://arxiv.org/abs/1905.11844">GRB 190114C paper</a>
         </article>
         <article id="rs-pol">
           <h3>Which way did the light vibrate?</h3>
-          <p>Light from a burst can vibrate more in one direction than another. That alignment, called polarization, can tell us about the magnetic field where the light was made. AstroSat lets us check whether the alignment holds as a burst unfolds.</p>
-          <a href="https://arxiv.org/abs/1807.01737">AstroSat paper</a>
+          <p>For GRB 171010A, we combined AstroSat, Fermi and Swift data to study its spectrum, afterglow and X-ray polarization. AstroSat's CZTI reported evidence for high polarization that changed with time and was higher above the spectral peak. Together, these measurements test competing pictures of how GRB jets radiate.</p>
+          <a href="https://arxiv.org/abs/1807.01737">AstroSat paper</a><p>A later CZTI catalog found no significant time-integrated polarization for this burst in the wider 100–600 keV band, setting an upper limit of about 30%.</p><a href="https://doi.org/10.3847/1538-4357/ac82ef">Later polarization catalog</a>
         </article>
         <article>
-          <h3>When the jet misses Earth</h3>
-          <p>A narrow jet can point away from us. As it slows, its afterglow becomes visible over a wider angle. With Jonathan Granot and Paz Beniamini, I study when a sky survey might catch that fading light.</p>
+          <h3>Afterglows without a trigger</h3>
+          <p>An afterglow can appear in a sky survey without a detected gamma-ray trigger. With Jonathan Granot and Paz Beniamini, I model how such "orphan" afterglows evolve and how their detection rates depend on survey depth, wavelength and cadence. An off-axis jet is one possible explanation.</p>
           <a href="https://indico.global/event/13758/contributions/120088/">Talk and slides</a>
         </article></div>
       </section>
@@ -127,7 +127,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/ae969d">A Search for GeV Emission from Magnetar Giant Flare Candidates with Fermi-LAT</a>
               <p class="byline"><strong>V. Chand</strong> et al. · ApJ 1011, 148</p>
-              <p class="paper-summary">Nearly five minutes after the Sculptor flare, Fermi caught a high-energy photon from the same direction. We looked for similar afterglows in six other suspected magnetar flares. None turned up, though for three of them Fermi missed the first 100 seconds.</p>
+              <p class="paper-summary">A delayed GeV signal from GRB 200415A, consistent with a magnetar giant flare in Sculptor, motivated a search of six other candidates. Our Fermi-LAT analysis found no significant GeV counterparts in those six; for three, the first 100 seconds had no exposure under standard selections.</p>
             </div>
           </li>
           <li class="pub" data-topic="grb">
@@ -135,7 +135,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/ae2eaf">Fast-cooling Synchrotron Prompt Emission from Internal Shocks in GRB 241030A</a>
               <p class="byline">Varun, B.-B. Zhang, X.-H. Zhao, J. Yang, R.-C. Chen &amp; <strong>V. Chand</strong> · ApJ 998, 90</p>
-              <p class="paper-summary">With each pulse in the burst’s second episode, the brightest part of the spectrum shifted up in energy and back down. A bend lower in the X-ray spectrum barely moved. That combination points to electrons cooling rapidly in shocks inside the jet.</p>
+              <p class="paper-summary">In the second episode, a spectral peak tracked the flux within pulses while a lower-energy break stayed nearly constant around 2–3 keV. The authors interpret the spectrum as fast-cooling synchrotron emission, favoring internal shocks.</p>
             </div>
           </li>
           <li class="pub" data-topic="grb">
@@ -143,7 +143,7 @@
             <div>
               <span class="paper-title">Orphan GRB Afterglows — Realistic Predictions and Survey Strategies</span>
               <p class="byline"><strong>V. Chand</strong>, J. Granot &amp; P. Beniamini · Manuscript in preparation</p>
-              <p class="paper-summary">A survey telescope can see an afterglow even if every gamma-ray detector missed the burst. We’re calculating how often a survey could catch that glow twice, before it fades, by changing how deeply it looks and when it returns. <a href="https://indico.global/event/13758/contributions/120088/">Conference abstract</a></p>
+              <p class="paper-summary">Orphan GRB afterglows are found without a targeted prompt-GRB trigger, potentially because of viewing geometry or a faint prompt signal. This work uses semi-analytic light curves calibrated to simulations to predict single- and multiple-epoch detections across survey wavelengths, sensitivities and cadences. <a href="https://indico.global/event/13758/contributions/120088/">Conference abstract</a></p>
             </div>
           </li>
           <li class="pub" data-topic="tev">
@@ -151,7 +151,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.1142/9789811269776_0243">Synchrotron and synchrotron self-Compton emission components in GRBs detected at very high energies</a>
               <p class="byline">J. C. Joshi, <strong>V. Chand</strong> &amp; S. Razzaque · Proceedings of the 16th Marcel Grossmann Meeting, 3009–3016</p>
-              <p class="paper-summary">Ten hours after GRB 180720B, a telescope on the ground could still see high-energy gamma rays. In our model for this burst and GRB 190114C, electrons in the blast wave give off light, then boost some of those photons to much higher energies.</p>
+              <p class="paper-summary">We study the afterglows of GRB 130427A, 190114C and 180720B using synchrotron-self-Compton models. Very-high-energy observations at late times help test how radiation from the external blast wave is produced.</p>
             </div>
           </li>
           <li class="pub" data-topic="magnetar">
@@ -159,7 +159,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.1088/1674-4527/21/9/236">Magnetar giant flare originating from GRB 200415A: transient GeV emission, time-resolved E<sub>p</sub>–L<sub>iso</sub> correlation and implications</a>
               <p class="byline"><strong>V. Chand</strong> et al. · Research in Astronomy and Astrophysics 21, 236</p>
-              <p class="paper-summary">What did the star throw into space? We estimated how much energy a cloud of electrons and their antimatter partners could carry away. The afterglow released about 30,000 times that much. In our model, heavier particles could carry the missing energy.</p>
+              <p class="paper-summary">For GRB 200415A, we studied the prompt spectral evolution alongside Fermi-LAT observations. The paper argues that a pure pair-plasma fireball cannot supply the energy needed for the GeV afterglow and considers baryonic outflows. A time-resolved peak-energy–luminosity correlation offers another clue to the outflow.</p>
             </div>
           </li>
           <li class="pub" data-selected data-topic="tev">
@@ -167,7 +167,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/abb5fc">MAGICal GRB 190114C: Implications of Cutoff in the Spectrum at sub-GeV Energies</a>
               <p class="byline"><strong>V. Chand</strong> et al. · ApJ 903, 9</p>
-              <p class="paper-summary">Three seconds into the burst, Fermi saw a sharp drop in the number of photons above about 50 MeV. Within a minute, MAGIC was seeing photons thousands of times more energetic. If collisions absorbed the early gamma rays, the missing light tells us how fast the jet was moving.</p>
+              <p class="paper-summary">In the 3–4 seconds after the trigger, joint Fermi GBM–LAT fits to GRB 190114C found a cutoff near 50 MeV in an additional spectral component. If pair-production opacity caused the cutoff, it constrains the emitting region and jet Lorentz factor.</p>
             </div>
           </li>
           <li class="pub" data-topic="magnetar">
@@ -175,7 +175,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/aba745">GRB 200415A: A Short Gamma-Ray Burst from a Magnetar Giant Flare?</a>
               <p class="byline">J. Yang, <strong>V. Chand</strong> et al. · ApJ 899, 106</p>
-              <p class="paper-summary">Two neutron stars colliding can make a short flash of gamma rays. Could a single star have made this one? Its position on the sky pointed toward the Sculptor galaxy. At that distance, the energy and shape of the flash fit a giant flare from a magnetar.</p>
+              <p class="paper-summary">GRB 200415A lay close to the Sculptor galaxy on the sky. Our analysis compared its location, timing, spectrum, energetics and high-energy emission with proposed origins, finding a magnetar giant flare the most natural explanation. A compact-merger GRB is harder to reconcile with an event at a nearby distance.</p>
             </div>
           </li>
           <li class="pub" data-topic="tev">
@@ -183,7 +183,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/ab9606">Peculiar Prompt Emission and Afterglow in the H.E.S.S.-detected GRB 190829A</a>
               <p class="byline"><strong>V. Chand</strong> et al. · ApJ 898, 42</p>
-              <p class="paper-summary">The burst flashed, went quiet for about 40 seconds, then flashed again. The second flash released more energy, even though its individual photons tended to carry less. Later, the X-ray afterglow flared for nearly three hours.</p>
+              <p class="paper-summary">Swift and Fermi saw two prompt episodes separated by roughly 40 seconds. The second dominated the energy output but had a lower spectral peak. The afterglow also showed an unusual flare lasting about 10,000 seconds.</p>
             </div>
           </li>
           <li class="pub" data-topic="polarimetry">
@@ -191,7 +191,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/ab40b7">Prompt Emission Polarimetry of Gamma-Ray Bursts with the AstroSat CZT Imager</a>
               <p class="byline">T. Chattopadhyay, S. V. Vadawale, E. Aarthy, N. P. S. Mithun, <strong>V. Chand</strong> et al. · ApJ 884, 123</p>
-              <p class="paper-summary">Sometimes a photon scattered from one AstroSat detector pixel into the next. By counting which way those photons scattered, we could tell that light from five of the 11 brightest bursts the imager saw that year tended to vibrate in a preferred direction.</p>
+              <p class="paper-summary">By measuring how photons scattered between CZTI pixels, the team studied the 11 brightest GRBs from AstroSat's first year. Five showed polarization signatures at 3σ or higher in this analysis; one showed a 2σ signature, and five yielded upper limits.</p>
             </div>
           </li>
           <li class="pub" data-selected data-topic="polarimetry">
@@ -199,7 +199,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/ab0826">AstroSat-CZTI Detection of Variable Prompt Emission Polarization in GRB 171010A</a>
               <p class="byline"><strong>V. Chand</strong> et al. · ApJ 874, 70</p>
-              <p class="paper-summary">Averaged over the whole flash, the light showed little sign of vibrating in a preferred direction. When we looked at the last of three intervals on its own, the most energetic X-rays showed a hint of alignment that the average had obscured.</p>
+              <p class="paper-summary">In a joint AstroSat, Fermi and Swift study of GRB 171010A, we found evidence for high polarization in the last of three time intervals at 200–300 keV, while the 100–300 keV time-integrated measurement was not clearly modulated. A later 100–600 keV catalog set a time-integrated upper limit.</p>
             </div>
           </li>
           <li class="pub" data-topic="polarimetry">
@@ -207,7 +207,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/aacd12">Violation of Synchrotron Line of Death by the Highly Polarized GRB 160802A</a>
               <p class="byline"><strong>V. Chand</strong> et al. · ApJ 862, 154</p>
-              <p class="paper-summary">In most of this burst, Fermi saw fewer low-energy photons than the usual model of electrons spiraling in a magnetic field predicts. AstroSat also found the light was strongly polarized. One way to explain both clues is that we saw a narrow jet near its edge.</p>
+              <p class="paper-summary">The 2018 joint analysis found a hard low-energy spectrum and reported high polarization at 100–300 keV. The authors discussed a narrow jet viewed near its edge as one interpretation. A later <a href="https://doi.org/10.3847/1538-4357/ac82ef">CZTI catalog</a> gives an upper limit of about 52% for time-integrated polarization in the wider 100–600 keV band.</p>
             </div>
           </li>
           <li class="pub" data-topic="grb">
@@ -215,7 +215,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.1093/mnras/stx1970">Surprise in simplicity: an unusual spectral evolution of a single pulse GRB 151006A</a>
               <p class="byline">R. Basak, S. Iyyani, <strong>V. Chand</strong> et al. · MNRAS 472, 891–903</p>
-              <p class="paper-summary">About 20 seconds in, the burst was already fading when its light shifted back toward higher energies. The brightness alone gave no hint of it. A second, harder pulse could have been hiding in the tail of the first.</p>
+              <p class="paper-summary">GRB 151006A appeared as a single pulse, but its spectral peak hardened around 16–20 seconds after initially softening. Hardness evolution and Bayesian-block analysis supported a second hard pulse; the paper also considered afterglow onset as a possible origin.</p>
             </div>
           </li>
           <li class="pub" data-selected data-topic="polarimetry">
@@ -223,7 +223,7 @@
             <div>
               <a class="paper-title" href="https://doi.org/10.3847/1538-4357/833/1/86">AstroSat CZT Imager Observations of GRB 151006A: Timing, Spectroscopy, and Polarization Study</a>
               <p class="byline">A. R. Rao, <strong>V. Chand</strong> et al. · ApJ 833, 86</p>
-              <p class="paper-summary">The burst was 61° from where AstroSat was pointing. Parts of the spacecraft blocked more gamma rays than others, casting a telltale shadow across the detector. We used that pattern to narrow down where the flash came from to within a few degrees.</p>
+              <p class="paper-summary">The burst was 61° from where AstroSat was pointing. Parts of the spacecraft blocked more gamma rays than others, casting a telltale shadow across the detector. Comparing that pattern with simulations, the paper estimated a localization uncertainty of about 10° for this burst.</p>
             </div>
           </li>
           <li class="pub" data-topic="grb">
@@ -231,7 +231,7 @@
             <div>
               <a class="paper-title" href="https://gcn.nasa.gov/circulars/20105">Radio upper limit on the GRB 161011A with the GMRT</a>
               <p class="byline">A. J. Nayana, <strong>V. Chand</strong>, P. Chandra &amp; A. R. Rao · GCN Circular 20105</p>
-              <p class="paper-summary">Ten days after the burst, we pointed India’s Giant Metrewave Radio Telescope at the same spot. The sky there looked quiet. At 1.39 GHz, any lingering radio glow was fainter than our detection limit of 120 microjanskys.</p>
+              <p class="paper-summary">At 1.39 GHz, GMRT observations around ten days after GRB 161011A found no radio afterglow, placing a 3-sigma upper limit of 120 microjanskys at the GRB position.</p>
             </div>
           </li>
         </ul>
@@ -243,16 +243,16 @@
         <ul class="story-list">
           <li><p class="story-source">The Wire Science · Vasudevan Mukunth</p>
             <h3><a href="https://science.thewire.in/science/isro-scores-big-with-this-astrosat-instrument/">ISRO Scores Big With This ASTROSAT Instrument</a></h3>
-            <p>On the day AstroSat’s imager came online, Swift spotted GRB 151006A. Mukunth explains what the Indian instrument could learn from a photon that struck two of its detector pixels.</p></li>
+            <p>On the day AstroSat's CZTI came online, Swift spotted GRB 151006A. Mukunth describes the early observation and how Compton scattering can help study burst polarization.</p></li>
           <li><p class="story-source">NASA · Francis Reddy</p>
             <h3><a href="https://www.nasa.gov/universe/nasa-missions-unmask-magnetar-eruptions-in-nearby-galaxies/">NASA Missions Unmask Magnetar Eruptions in Nearby Galaxies</a></h3>
-            <p>The Sculptor flare swept past Mars on its way across the solar system. Astronomers compared the times it reached different spacecraft to pinpoint its origin in a galaxy 11 million light-years away.</p></li>
+            <p>A brief pulse of X-rays and gamma rays swept past Mars and Earth. Comparing arrival times across spacecraft, astronomers located GRB 200415A in the direction of the Sculptor galaxy, about 11.4 million light-years away.</p></li>
           <li><p class="story-source">NASA · Francis Reddy</p>
             <h3><a href="https://www.nasa.gov/universe/nasas-fermi-swift-missions-enable-a-new-era-in-gamma-ray-science/">NASA’s Fermi, Swift Missions Enable a New Era in Gamma-ray Science</a></h3>
             <p>Fifty seconds after the alert for GRB 190114C, two telescopes on La Palma were already on target. They caught light carrying up to a trillion electron volts per photon.</p></li>
           <li><p class="story-source">DESY</p>
             <h3><a href="https://www.desy.de/news/news_search/index_eng.html?openDirectAnchor=2080&amp;two_columns=1">Front-row view reveals exceptional cosmic explosion</a></h3>
-            <p>From Namibia, the H.E.S.S. team followed GRB 190829A for three nights. The most energetic gamma rays faded at much the same pace as the X-rays, a puzzle for models of how a blast wave makes light.</p></li>
+            <p>From Namibia, H.E.S.S. followed GRB 190829A's afterglow for up to three days. Its very-high-energy gamma-ray and X-ray components faded in step, challenging models for the emission.</p></li>
         </ul>
       </section>
       <section class="chapter" id="talks" aria-labelledby="talk-title">
